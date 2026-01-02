@@ -6,7 +6,7 @@
 }
 
 body{
-    background-color: #505050;
+    background-color: #393030;
 }
 
 h1{
@@ -53,8 +53,8 @@ P{
 }
 
 .btn-b{
-    background-color: rgb(214, 214, 214);
-    color: black;
+    background-color: rgb(244, 230, 230);
+    color: rgb(133, 125, 125);
 }
 
 .container{
